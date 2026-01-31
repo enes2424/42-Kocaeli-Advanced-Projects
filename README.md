@@ -47,6 +47,6 @@
 [django_piscine_tree]: https://github.com/enes2424/42-Kocaeli-Django-Piscine
 [django_badge]: https://img.shields.io/badge/PISCINE-2ecc71?style=for-the-badge&logoColor=white
 [unity_piscine_tree]: https://github.com/enes2424/42-Kocaeli-Unity-Piscine
-[unity_badge]: https://img.shields.io/badge/PISCINE-2ecc71?style=for-the-badge&logoColor=white
+[unity_badge]: https://img.shields.io/badge/PISCINE-e67e22?style=for-the-badge&logoColor=white
 
 </table>
